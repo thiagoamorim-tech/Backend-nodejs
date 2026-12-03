@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Consulta de Endereço</title>
+</head>
+<body>
+    <h3>Consulta de Endereço</h3>
+
+    <form>
+        <label for="cepvalor">INFORME O CEP: </label><br>
+        <input type="text" id="cepvalor" name="cepvalor"> <br><br>
+        <button type="button" id="btnConsultar" onclick="consultarCEP()">Consultar</button>
+    </form>
+
+    <p id="mensagem"></p>
+    <h5 id="logradouro">Logradouro: </h5>
+    <h5 id="bairro">Bairro: </h5>
+    <h5 id="cidade">Cidade: </h5>
+    <h5 id="estado">Estado: </h5>
+
+    <script src="./script.js"></script>
+</body>
+</html>
